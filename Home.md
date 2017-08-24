@@ -3,12 +3,9 @@
 ## We are happy that you  like this wiki page.
 
 ***
-
 this goes inside a hr
-
-
-
 ***
+
 *  sub1
 *   sub1.1
  sub 1.1.1
