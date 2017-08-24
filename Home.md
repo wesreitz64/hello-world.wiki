@@ -1,6 +1,6 @@
-# Welcome to the hello-world wiki!#
+# Welcome to the hello-world wiki!
 
-##We are happy that you  like this wiki page.#
+## We are happy that you  like this wiki page.
 
 ***
 
