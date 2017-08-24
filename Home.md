@@ -14,7 +14,7 @@ this would also be a code block
       `public class MyFunction 
 
 
-1. 1. 1. 
+This is a code sample
 ```{
     public void main()
     {
@@ -23,12 +23,3 @@ this would also be a code block
         }`
     }'
 ```
-1. 1. 1. sub3
-1. one
-2.to
-3. three
-3.1 threeodotone
-
-1. 1. 1. one
-1. 1. 1. two
-1. 1. 1. 
